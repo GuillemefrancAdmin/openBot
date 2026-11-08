@@ -1,0 +1,41 @@
+# Analyser les risques — Guide (Guide no 3 de la démarche de prévention)
+
+- **Organisme :** CNESST (Québec)
+- **URL du PDF :** https://www.cnesst.gouv.qc.ca/sites/default/files/documents/guide-analyser-risques.pdf
+- **Page web liée :** https://www.cnesst.gouv.qc.ca/fr/prevention-securite/organiser-prevention/sante-securite-travail-pour-tous/demarche-prevention/analyser-risques-milieu-travail
+- **Édition :** juin 2026, ISBN 978-2-555-04257-5 (PDF)
+- **Consulté :** 2026-10-13
+- **Original :** NON TÉLÉCHARGÉ. Le site CNESST renvoie une page de vérification Cloudflare (HTTP 403) aux téléchargements faits depuis la boîte. Le texte a été lu avec un outil de lecture web le 2026-10-13. À télécharger dans un navigateur, puis à enregistrer ici sous `source-original.pdf`.
+- **Statut :** source primaire, officielle. CITABLE.
+
+## Contenu utile pour la grille (pages imprimées, selon la table des matières)
+- **p. 5.** Le niveau de risque est établi à partir de 2 paramètres : la gravité du dommage et sa probabilité d'occurrence. « Tous les risques identifiés devront être pris en charge, incluant ceux dont la gravité est jugée mineure ou dont la probabilité d'occurrence est très faible. »
+- **p. 4, note 2.** La méthode est inspirée de la norme MIL-STD-882E.
+- **p. 7.** Les milieux de travail choisissent la méthode la plus appropriée. Le guide propose la « méthode d'estimation des risques », une matrice 4×4 (Tableau 1 = Tableau 5).
+- **p. 7-9, Tableau 3, gravité de 1 à 4 :**
+  - 1 Mineure : premiers secours.
+  - 2 Modérée : sans séquelles permanentes, avec consultation médicale ou arrêt de travail.
+  - 3 Grave : lésion grave, retour au travail possible.
+  - 4 Très grave : décès ou lésion permanente.
+  - La gravité vise uniquement les dommages aux travailleurs, et non les dommages matériels.
+- **p. 10-12, Tableau 4, probabilité de 1 à 4 :**
+  - 1 Très peu probable : on suppose que le dommage ne se produira pas.
+  - 2 Peu probable : peut tout de même se produire, avec une occurrence raisonnablement prévisible susceptible de se produire une fois.
+  - 3 Probable : peut se produire parfois.
+  - 4 Très probable : peut se produire souvent.
+  - Éléments à considérer : fréquence, durée et dose d'exposition ; environnement ; organisation de la SST ; équipement ; facteurs humains et organisationnels ; mesures en place ; registre d'accidents.
+- **p. 13, Tableau 5, matrice.** Elle est identique à la matrice de la grille v0.1 :
+  - P4 : Très élevé, Très élevé, Élevé, Modéré.
+  - P3 : Très élevé, Élevé, Modéré, Faible.
+  - P2 : Élevé, Modéré, Modéré, Faible.
+  - P1 : Modéré, Modéré, Modéré, Faible.
+  - Dans chaque ligne, les colonnes vont de G4 à G1.
+- **p. 13-14, légende des niveaux (horizon d'action) :**
+  - Très élevé : « mesures de prévention immédiates et la mise en place de mesures de contrôle rapidement ».
+  - Élevé : « mesures de prévention et de contrôle à court terme ».
+  - Modéré : « mesures de prévention à moyen terme » et mesures de contrôle si des mesures sont déjà en place.
+  - Faible : « mesures de prévention à long terme » et mesures de contrôle.
+- **p. 14, règle de départage :** « si plusieurs risques ont obtenu le même niveau, il faut établir des priorités en se basant sur le dommage qui, s'il survenait, serait le plus grave ». Les risques immédiats pour la vie sont traités en priorité, avec des mesures temporaires ou permanentes « sans attendre ».
+- **p. 4.** L'analyse est facultative pour les établissements de 19 travailleurs ou moins. Elle ne l'est pas pour l'UQAC.
+- **Aucun délai en jours n'est fixé.** Le guide donne seulement des horizons qualitatifs.
+- **Annexes 1-2 :** 3 exemples en milieu de travail et des exemples par type de risque (chimique, biologique, physique, ergonomique, psychosocial, sécurité). On y trouve notamment le travail de bureau et le télétravail (G2/P2 et G2/P3, risque modéré).

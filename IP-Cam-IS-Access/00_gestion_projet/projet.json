@@ -1,0 +1,15 @@
+{
+  "nom": "IP-Cam-IS-Access",
+  "description": "Intégration de caméras IP ICSee 4K WiFi pour analyse par IA locale et automatisation domotique (snapshots toutes les 30s).",
+  "date_creation": "2026-11-08",
+  "statut": "idées",
+  "phases": [
+    "01_ideation",
+    "02_opportunite",
+    "03_dossier_affaires",
+    "04_cadrage",
+    "05_planification",
+    "06_execution",
+    "07_cloture"
+  ]
+}

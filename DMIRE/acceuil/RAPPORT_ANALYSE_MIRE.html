@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapport d'Analyse : Bureau MIRE (UQAC)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .section-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .section-card:hover { transform: translateY(-4px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); }
+        .sidebar-link:hover { background-color: #f3f4f6; color: #2563eb; }
+        .active-link { border-left: 4px solid #2563eb; background-color: #eff6ff; color: #1e40af; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Sidebar Navigation -->
+    <aside class="fixed inset-y-0 left-0 w-64 bg-white border-r border-slate-200 hidden lg:block z-50">
+        <div class="p-6">
+            <div class="text-blue-600 text-2xl font-bold flex items-center gap-2">
+                <i class="fas fa-microscope"></i>
+                <span>MIRE Report</span>
+            </div>
+        </div>
+        <nav class="mt-4 px-4 space-y-1">
+            <a href="#header" class="sidebar-link block px-4 py-3 rounded-lg text-sm font-medium transition-colors">Introduction</a>
+            <a href="#mission" class="sidebar-link block px-4 py-3 rounded-lg text-sm font-medium transition-colors">Identité & Mission</a>
+            <a href="#expertise" class="sidebar-link block px-4 py-3 rounded-lg text-sm font-medium transition-colors">Expertise Technique</a>
+            <a href="#structure" class="sidebar-link block px-4 py-3 rounded-lg text-sm font-medium transition-colors">Structure & Équipe</a>
+            <a href="#ecosystem" class="sidebar-link block px-4 py-3 rounded-lg text-sm font-medium transition-colors">Écosystème Partenaire</a>
+            <a href="#services" class="sidebar-link block px-4 py-3 rounded-lg text-sm font-medium transition-colors">Services Offerts</a>
+            <a href="#equipment" class="sidebar-link block px-4 py-3 rounded-lg text-sm font-medium transition-colors">Inventaire Technique</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="lg:ml-64 min-h-screen">
+        
+        <!-- Header Section -->
+        <header id="header" class="bg-white border-b border-slate-200 py-12 px-8 lg:px-16">
+            <div class="max-w-4xl">
+                <span class="text-blue-600 font-semibold tracking-wide uppercase text-sm">Rapport d'Analyse Officiel</span>
+                <h1 class="text-4xl font-extrabold text-slate-900 mt-2 mb-6">Bureau MIRE (UQAC)</h1>
+                <div class="flex flex-wrap gap-6 text-sm text-slate-500">
+                    <span class="flex items-center gap-2"><i class="far fa-calendar-alt"></i> 20 octobre 2026</span>
+                    <span class="flex items-center gap-2"><i class="fas fa-folder-open"></i> Dossier DMIRE</span>
+                    <span class="flex items-center gap-2"><i class="fas fa-file-alt"></i> Analyse de Structure & Expertise</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Content Wrapper -->
+        <div class="p-8 lg:p-16 max-w-5xl mx-auto space-y-16">
+
+            <!-- 1. Identité et Mission -->
+            <section id="mission" class="scroll-mt-20">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="p-2 bg-blue-100 text-blue-600 rounded-lg"><i class="fas fa-info-circle text-xl"></i></div>
+                    <h2 class="text-2xl font-bold text-slate-800">Identité et Mission</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm section-card">
+                        <h3 class="text-lg font-semibold text-blue-700 mb-3">La Mission</h3>
+                        <p class="text-slate-600 leading-relaxed italic">"Opérer, actualiser, entretenir et implanter des infrastructures majeures de recherche au profit du personnel professoral, des étudiants et des partenaires industriels/académiques de l'UQAC."</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm section-card">
+                        <h3 class="text-lg font-semibold text-blue-700 mb-3">La Vision</h3>
+                        <p class="text-slate-600 leading-relaxed italic">"Créer des environnements performants, propices à la créativité et à l'innovation, répondant aux standards mondiaux de sécurité, fiabilité et accessibilité."</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Expertise -->
+            <section id="expertise" class="scroll-mt-20">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="p-2 bg-indigo-100 text-indigo-600 rounded-lg"><i class="fas fa-brain text-xl"></i></div>
+                    <h2 class="text-2xl font-bold text-slate-800">Expertise et Domaines de Recherche</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 flex gap-4 items-start section-card">
+                        <i class="fas fa-plane text-indigo-500 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold">Aéronautique & Givrage</h4>
+                            <p class="text-sm text-slate-600">Étude du givrage, fluides antigivrants (LIMA) et érosion.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 flex gap-4 items-start section-card">
+                        <i class="fas fa-atom text-indigo-500 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold">Science des Matériaux</h4>
+                            <p class="text-sm text-slate-600">Caractérisation (RMN, XPS), traitement de surface et plasma.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 flex gap-4 items-start section-card">
+                        <i class="fas fa-flask text-indigo-500 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold">Génie des Procédés</h4>
+                            <p class="text-sm text-slate-600">Polymères, micro-injection et caractérisation thermique.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 flex gap-4 items-start section-card">
+                        <i class="fas fa-mountain text-indigo-500 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold">Géotechnique & Mines</h4>
+                            <p class="text-sm text-slate-600">Essais sur sols/roches, exploration minérale (CONSOREM).</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Structure -->
+            <section id="structure" class="scroll-mt-20">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="p-2 bg-emerald-100 text-emerald-600 rounded-lg"><i class="fas fa-users text-xl"></i></div>
+                    <h2 class="text-2xl font-bold text-slate-800">Structure Organisationnelle</h2>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm section-card">
+                    <div class="p-6 bg-emerald-50 border-b border-emerald-100">
+                        <span class="text-emerald-700 font-semibold text-sm uppercase tracking-wider">Effectif total : 23 membres</span>
+                    </div>
+                    <div class="divide-y divide-slate-100">
+                        <div class="p-6 flex items-center justify-between">
+                            <span class="font-medium">Direction</span>
+                            <span class="text-slate-500 text-sm">1 Membre (Romain Cunat)</span>
+                        </div>
+                        <div class="p-6 flex items-center justify-between">
+                            <span class="font-medium">Recherche & Expertise</span>
+                            <span class="text-slate-500 text-sm">5 Membres (Jean-Denis Brassard, Derek Harvey, Caroline Blackburn, Guillaume Bonneau, Mathieu Martel)</span>
+                        </div>
+                        <div class="p-6 flex items-center justify-between">
+                            <span class="font-medium">Support Technique & Laboratoire</span>
+                            <span class="text-slate-500 text-sm">14 Membres (Techniciens spécialisés)</span>
+                        </div>
+                        <div class="p-6 flex items-center justify-between">
+                            <span class="font-medium">Gestion Administrative</span>
+                            <span class="text-slate-500 text-sm">3 Membres (Pascal Vandal, Mélanie Fortier, Nancy Tremblay)</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Ecosystem -->
+            <section id="ecosystem" class="scroll-mt-20">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="p-2 bg-orange-100 text-orange-600 rounded-lg"><i class="fas fa-network-wired text-xl"></i></div>
+                    <h2 class="text-2xl font-bold text-slate-800">Écosystème Partenaire</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                    <div class="bg-orange-50 border border-orange-100 p-4 rounded-xl font-medium text-orange-800"><i class="fas fa-check mr-2"></i> CTVB (Bioproduits)</div>
+                    <div class="bg-orange-50 border border-orange-100 p-4 rounded-xl font-medium text-orange-800"><i class="fas fa-check mr-2"></i> CSFM (Soudage)</div>
+                    <div class="bg-orange-50 border border-orange-100 p-4 rounded-xl font-medium text-orange-800"><i class="fas fa-check mr-2"></i> CERM/CONSOREM (Mines)</div>
+                    <div class="bg-orange-50 border border-orange-100 p-4 rounded-xl font-medium text-orange-800"><i class="fas fa-check mr-2"></i> LIMA / LaRGIS (Surface)</div>
+                </div>
+            </section>
+
+             <!-- 5. Services -->
+             <section id="services" class="scroll-mt-20">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="p-2 bg-purple-100 text-purple-6/60 rounded-lg"><i class="fas fa-concierge-bell text-xl"></i></div>
+                    <h2 class="text-2xl font-bold text-slate-800">Services Offerts</h2>
+                </div>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-4 p-4 bg-white rounded-xl border border-slate-200 shadow-sm">
+                        <span class="w-8 h-8 flex items-center justify-center bg-purple-100 text-purple-600 rounded-full font-bold">1</span>
+                        <span class="font-medium">Soutien administratif pour projets de recherche</span>
+                    </li>
+                    <li class="flex items-center gap-4 p-4 bg-white rounded-xl border border-slate-200 shadow-sm">
+                        <span class="w-8 h-8 flex items-center justify-center bg-purple-100 text-purple-600 rounded-full font-bold">2</span>
+                        <span class="font-medium">Location d'infrastructures et équipements spécialisés</span>
+                    </li>
+                    <li class="flex items-center gap-4 p-4 bg-white rounded-xl border border-slate-200 shadow-sm">
+                        <span class="w-8 h-8 flex items-center justify-center bg-purple-100 text-purple-600 rounded-full font-bold">3</span>
+                        <span class="font-medium">Expertise technique personnalisée</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 6. Inventaire -->
+            <section id="equipment" class="scroll-mt-20 pb-20">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="p-2 bg-rose-100 text-rose-600 rounded-lg"><i class="far fa-tools text-xl"></i></div>
+                    <h2 class="text-2xl font-bold text-slate-800">Inventaire Technique (Synthèse)</h2>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg">
+                    <table class="w-full text-left border-collapse">
+                        <thead class="bg-slate-800 text-white text-sm uppercase tracking-wider">
+                            <tr>
+                                <th class="p-5 font-semibold">Thématique</th>
+                                <th class="p-5 font-semibold">Équipements Clés</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-sm">
+                            <tr>
+                                <td class="p-5 font-bold text-slate-700 bg-slate-50/50">Analyse Chimique</td>
+                                <td class="p-5 text-slate-600">RMN (400/500 MHz), XPS, Micro-CT, DSC, Potentiostat.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-5 font-bold text-slate-700 bg-slate-50/5/5">Environnement</td>
+                                <td class="p-5 text-slate-600">Souffleries givrantes (DAT, SRB), Chambres climatiques.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-5 font-bold text-slate-700 bg-slate-50/50">Mécanique</td>
+                                <td class="p-5 text-slate-600">Presse Criterion, MTS 250, Robot de soudage, Imprimante 3D.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-5 font-bold text-slate-700 bg-slate-50/50">Physico-chimie</td>
+                                <td class="p-5 text-slate-600">Plasma froid, Électrofilage, Anodisation.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-slate-900 text-slate-400 py-12 px-8 text-center text-sm">
+            <p>&copy; 2026 Bureau MIRE (UQAC) - Rapport d'Analyse Généré Automatiquement</p>
+            <div class="mt-4 flex justify-center gap-4">
+                <a href="#" class="hover:text-white transition-colors underline decoration-slate-700">Sources Brutes</a>
+                <span class="text-slate-700">|</span>
+                <a href="#" class="hover:text-white transition-colors underline decoration-slate-700">Contact Administration</a>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>

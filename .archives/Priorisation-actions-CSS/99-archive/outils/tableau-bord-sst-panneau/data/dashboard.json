@@ -1,0 +1,23 @@
+{
+  "majLe": "2026-11-03",
+  "echeance": "2026-11-06",
+  "statutGlobal": "Tâches 0.1 à 4.4 faites ; L1–L3 en v2.0 (matrice CNESST 4 × 4). Restent des validations avec le comité SST et le CSS-UQAC.",
+  "livrables": [
+    { "id": "L1", "nom": "Guide de priorisation", "version": "v2.0", "statut": "fait" },
+    { "id": "L2", "nom": "Grille d'inventaire G × P", "version": "v2.0", "statut": "délais en jours à fixer" },
+    { "id": "L3", "nom": "Modèle de plan d'action", "version": "v2.0", "statut": "fait" },
+    { "id": "L4", "nom": "Checklist tolérance zéro", "version": "v1.1", "statut": "fait" }
+  ],
+  "aFaire": [
+    "Fixer les délais en jours avec le comité SST (L2, 0-Parametres, bloc D)",
+    "Confirmer les pages du guide CNESST « Analyser les risques » dans le PDF",
+    "Valider la valeur du bonus (5 pts) et le rattachement des risques prédominants 3 à 5 avec le CSS-UQAC",
+    "Agrandir la ligne 28 de l'onglet 4 du classeur SharePoint",
+    "Confirmer le rôle d'approbation de la Direction dans le BPMN"
+  ],
+  "decisions": [
+    "11-02 — Classeur SharePoint v21.0 : onglet 2b, bonus risque prédominant, cibles 2 et 10 corrigées",
+    "11-02 — Bonus par risque prédominant présent (option B, 5 pts à valider)",
+    "11-02 — Matrice CNESST 4 × 4, hiérarchie à 6 niveaux, classeur de référence = SharePoint"
+  ]
+}

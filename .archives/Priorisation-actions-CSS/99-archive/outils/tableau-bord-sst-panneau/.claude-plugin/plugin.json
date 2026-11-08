@@ -1,0 +1,1 @@
+{ "name": "tableau-bord-sst", "version": "0.1.0", "description": "Mini tableau de bord du projet Priorisation des actions SST (CSS-UQAC)", "types": "./types/index.d.ts" }
