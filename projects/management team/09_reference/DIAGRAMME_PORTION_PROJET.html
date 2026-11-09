@@ -1,0 +1,15 @@
+﻿<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Diagramme : portion projet</title></head><body style="font-family:sans-serif;margin:24px">
+<h1>Diagramme : portion projet</h1>
+<pre class="mermaid">
+flowchart TD
+    SiC[Second in Command] -->|délégation| TL[Team Lead du projet]
+    TL --> Sp[Spécialistes et Researcher]
+    TL -->|dossiers de travail| Dossiers["projects\work ou Perso\...\nom-du-projet"]
+    Dossiers --> Gab["PLAN.md + gabarit 00 à 99"]
+    AUD["Auditeur de conformité<br/>lecture seule, quotidien 08:00"] -->|écarts| SiC
+    AUD -.->|écart nouveau| TL
+</pre>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs'; mermaid.initialize({ startOnLoad: true });</script>
+</body></html>
+

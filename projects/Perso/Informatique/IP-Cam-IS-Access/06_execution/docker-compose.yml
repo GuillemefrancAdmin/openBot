@@ -1,0 +1,82 @@
+version: '3.9'
+
+services:
+  # MQTT Broker for automation
+  mosquitto:
+    image: eclipse-mosquitto:latest
+    container_name: mqtt_broker
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitno/log
+
+  # Frigate NVR for video management and object detection
+  frigate:
+    container_name: frigate
+    privileged: true # Needed for hardware access (GPU/Coral)
+    restart: unless-stopped
+    image: ghcr.io/blakeblackshear/frigate:stable
+    shm_size: "64mb" # Adjust based on camera count and resolution
+    devices:
+      - /dev/dri:/dev/dri # Intel GPU or similar
+      # - /dev/nvidia0:/dev/nvidia0 # NVIDIA GPU access
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ./frigate/config:/config
+      - ./frigate/storage:/media/frigate
+      - type: tmpfs # Reduces disk wear for recordings
+        target: /tmp/cache
+        tmpfs:
+          size: 1000000000
+    ports:
+      - "5000:5000"
+      - "8554:8554" # RTSP feeds
+      - "8555:8555/tcp" # WebRTC
+      - "8555:8555/udp" # WebRTC
+    environment:
+      FRIGATE_RTSP_PASSWORD: "your_password"
+    depends_on:
+      - mosquitto
+
+  # Home Assistant for automation orchestration
+  homeassistant:
+    container_name: homeassistant
+    image: ghcr.io/home-assistant/home-assistant:stable
+    privileged: true
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./homeassistant/config:/config
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      - TZ=Europe/Montreal
+
+  # vLLM for high-concurrency LLM/VLM inference
+  vllm:
+    container_name: vllm_inference
+    image: vllm/vllm-openai:latest
+    restart: unless-stopped
+    # Requires NVIDIA GPU and NVIDIA Container Toolkit
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    volumes:
+      - ./vllm/models:/root/.cache/huggingface
+    ports:
+      - "8000:8000"
+    command: >
+      --model Qwen/Qwen2-VL-7B-Instruct
+      --trust-remote-code
+      --max-model-len 4096
+    environment:
+      - HUGGINGFACE_HUB_TOKEN=your_token_here
+    depends_on:
+      - mosquitto

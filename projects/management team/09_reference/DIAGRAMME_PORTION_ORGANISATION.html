@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Diagramme : portion organisation</title></head><body style="font-family:sans-serif;margin:24px">
+<h1>Diagramme : portion organisation</h1>
+<pre class="mermaid">
+flowchart TD
+    Panneau["Panneau gauche OpenBot<br/>source de vérité"] -->|hiérarchie| Regles["REGLES_ORGANISATION_DOSSIERS.md"]
+    Regles -->|gabarit underscore| Gab2["Gabarit des sous-dossiers"]
+    U([Utilisateur]) -->|« oui » par lot| SiC2[Second in Command]
+    SiC2 -->|exécute le lot approuvé| OBS[openBot specialiste]
+    OBS --> Disque["D:\Github\openBot\projects"]
+    AUD2[Auditeur] -->|rapport d'écarts| SiC2
+    SiC2 -->|propose les corrections| U
+</pre>
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs'; mermaid.initialize({ startOnLoad: true });</script>
+</body></html>
+
